@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Detroit Hawks Diesel Repair & Road Service</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background: #111;
+    color: #eee;
+}
+
+/* HEADER */
+.top-header {
+    background-color: #000;
+    color: white;
+    padding: 20px 40px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-bottom: 5px solid #c40000;
+}
+
+.logo {
+    height: 80px;
+}
+
+.company-title {
+    text-align: center;
+    flex: 1;
+}
+
+.company-title h1 {
+    margin: 0;
+    font-size: 38px;
+    font-weight: 900;
+    letter-spacing: 2px;
+}
+
+.company-title p {
+    margin: 5px 0 0;
+    font-size: 18px;
+    font-weight: bold;
+    color: white;
+}
+
+nav {
+    background-color: #c40000;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+nav a {
+    color: white;
+    padding: 15px 25px;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 15px;
+}
+
+nav a:hover {
+    background-color: #8a0000;
+}
+
+/* SECTIONS */
+section {
+    margin: 40px auto;
+    max-width: 1100px;
+    padding: 50px 30px;
+    border-radius: 10px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.3);
+    position: relative;
+    overflow: hidden;
+    color: white;
+}
+
+/* Section 1: About - dark grey */
+#about {
+    background-color: #2f2f2f;
+}
+
+/* Section 2: Services - photo6 background with overlay */
+#services::before {
+    content: "";
+    position: absolute;
+    top:0; left:0; right:0; bottom:0;
+    z-index: 0;
+    background-image: url('photo6.jpg');
+    background-size: cover;
+    background-position: center;
+    opacity: 0.8; /* overlay for readability */
+}
+
+#services > * {
+    position: relative;
+    z-index: 1;
+}
+
+/* Section 3: Road - photo7 background with overlay */
+#road::before {
+    content: "";
+    position: absolute;
+    top:0; left:0; right:0; bottom:0;
+    z-index: 0;
+    background-image: url('photo7.jpg');
+    background-size: cover;
+    background-position: center;
+    opacity: 0.8;
+}
+
+#road > * {
+    position: relative;
+    z-index: 1;
+}
+
+/* Section 4: Contact - light grey with transparency */
+#contact {
+    background-color: rgba(211,211,211,0.5); /* light grey 50% transparent */
+    color: black;
+}
+
+/* Headings */
+h2 {
+    text-align: center;
+    font-size: 32px;
+    font-weight: 900;
+    color: #c40000;
+    margin-bottom: 30px;
+    text-transform: uppercase;
+}
+
+/* Gallery */
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 15px;
+    margin-bottom: 30px;
+}
+
+.gallery img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.4);
+}
+
+.about-text, .road-box, .services-list, .contact-info {
+    font-size: 18px;
+    line-height: 1.7;
+    max-width: 900px;
+    margin: auto;
+    font-weight: 500;
+}
+
+.services-list {
+    columns: 2;
+    font-weight: bold;
+}
+
+.services-list li {
+    margin-bottom: 12px;
+}
+
+.call-now {
+    background-color: #c40000;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    margin-top: 30px;
+    font-size: 26px;
+    font-weight: 900;
+    border-radius: 8px;
+    letter-spacing: 1px;
+}
+
+footer {
+    background-color: #000;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    font-weight: bold;
+    margin-top: 40px;
+}
+
+@media (max-width: 768px) {
+    .services-list { columns: 1; }
+    .top-header { flex-direction: column; text-align: center; }
+    .logo { margin-bottom: 15px; }
+}
+</style>
+</head>
+
+<body>
+
+<div class="top-header">
+    <img src="logo.jpg" alt="Detroit Hawks Diesel Repair Logo" class="logo">
+    <div class="company-title">
+        <h1>DETROIT HAWKS DIESEL REPAIR</h1>
+        <p>PROFESSIONAL DIESEL TRUCK REPAIR & 24/7 EMERGENCY ROAD SERVICE</p>
+        <p style="margin-top:10px; font-size:20px; font-weight:900; letter-spacing:1px;">
+            FAST • HONEST • PROFESSIONAL
+        </p>
+    </div>
+    <div style="width:80px;"></div>
+</div>
+
+<nav>
+    <a href="#about">ABOUT</a>
+    <a href="#services">SERVICES</a>
+    <a href="#road">ROAD SERVICE</a>
+    <a href="#contact">CONTACT</a>
+</nav>
+
+<section id="about">
+    <h2>OUR SHOP & WORK</h2>
+    <div class="gallery">
+        <img src="photo1.jpg" alt="Shop Photo 1">
+        <img src="photo2.jpg" alt="Shop Photo 2">
+        <img src="photo3.jpg" alt="Shop Photo 3">
+        <img src="photo4.jpg" alt="Shop Photo 4">
+        <img src="photo5.jpg" alt="Shop Photo 5">
+    </div>
+    <div class="about-text">
+        Detroit Hawks Diesel Repair and Road Service specializes in diesel diagnostics, engine repair, battery checks, brake systems, electrical systems, and complete truck maintenance. Our experienced technicians are committed to keeping your truck running safely and efficiently.
+    </div>
+</section>
+
+<section id="services">
+    <h2>FULL REPAIR SERVICES</h2>
+    <ul class="services-list">
+        <li>Engine Diagnostics & Repair</li>
+        <li>Battery Check & Replacement</li>
+        <li>Brake System Repair</li>
+        <li>Transmission Service</li>
+        <li>Oil Changes & Maintenance</li>
+        <li>Electrical System Repair</li>
+        <li>Cooling System Repair</li>
+        <li>Fuel System Service</li>
+        <li>Suspension & Steering Repair</li>
+        <li>Air System Repairs</li>
+        <li>Starter & Alternator Repair</li>
+        <li>Check Engine Light Diagnosis</li>
+    </ul>
+</section>
+
+<section id="road">
+    <h2>24/7 EMERGENCY ROAD SERVICE</h2>
+    <div class="road-box">
+        We provide emergency mobile repair services 24 hours a day, 7 days a week throughout Detroit and surrounding areas. If your truck breaks down anywhere, our mobile team will come directly to you — anytime, day or night.
+        <br><br>
+        • Emergency Breakdown Assistance<br>
+        • On-Site Diagnostics<br>
+        • Battery Jump Starts & Replacement<br>
+        • Brake & Air System Repairs<br>
+        • Fuel Delivery<br>
+        • Minor Engine Repairs On-Site
+    </div>
+    <div class="call-now">
+        CALL NOW – 313-977-1012
+    </div>
+</section>
+
+<section id="contact">
+    <h2>CONTACT INFORMATION</h2>
+    <div class="contact-info">
+        📞 PHONE: 313-977-1012<br>
+        📷 INSTAGRAM: @DetroitHawksDieselRepair<br>
+        📍 LOCATION: 12280 Burt Rd, Detroit, MI 48228, USA
+    </div>
+</section>
+
+<footer>
+    © 2026 DETROIT HAWKS DIESEL REPAIR & ROAD SERVICE. ALL RIGHTS RESERVED.
+</footer>
+
+</body>
+</html>
